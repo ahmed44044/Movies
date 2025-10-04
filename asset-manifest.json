@@ -1,0 +1,21 @@
+{
+  "files": {
+    "main.css": "/ahmed44044/Movies/static/css/main.4aea8153.css",
+    "main.js": "/ahmed44044/Movies/static/js/main.eb6c2dff.js",
+    "static/js/453.30ca1ec3.chunk.js": "/ahmed44044/Movies/static/js/453.30ca1ec3.chunk.js",
+    "static/media/avatar.jpg": "/ahmed44044/Movies/static/media/avatar.f1981e3741d9f24e6e6d.jpg",
+    "static/media/fa-solid-900.woff2": "/ahmed44044/Movies/static/media/fa-solid-900.0ae4e6254fc19607c79e.woff2",
+    "static/media/fa-brands-400.woff2": "/ahmed44044/Movies/static/media/fa-brands-400.e7461d69dbbff1310a5c.woff2",
+    "static/media/fa-regular-400.woff2": "/ahmed44044/Movies/static/media/fa-regular-400.1f38a564cd9eae27ebc3.woff2",
+    "static/media/error-page-not-found.webp": "/ahmed44044/Movies/static/media/error-page-not-found.d633b3acd4a0721340ca.webp",
+    "static/media/fa-v4compatibility.woff2": "/ahmed44044/Movies/static/media/fa-v4compatibility.661bd6b7245d5205d3e1.woff2",
+    "index.html": "/ahmed44044/Movies/index.html",
+    "main.4aea8153.css.map": "/ahmed44044/Movies/static/css/main.4aea8153.css.map",
+    "main.eb6c2dff.js.map": "/ahmed44044/Movies/static/js/main.eb6c2dff.js.map",
+    "453.30ca1ec3.chunk.js.map": "/ahmed44044/Movies/static/js/453.30ca1ec3.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.4aea8153.css",
+    "static/js/main.eb6c2dff.js"
+  ]
+}
