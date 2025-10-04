@@ -1,21 +1,21 @@
 {
   "files": {
-    "main.css": "/static/css/main.05527b23.css",
-    "main.js": "/static/js/main.ecb8c13a.js",
-    "static/js/453.30ca1ec3.chunk.js": "/static/js/453.30ca1ec3.chunk.js",
-    "static/media/avatar.jpg": "/static/media/avatar.f1981e3741d9f24e6e6d.jpg",
-    "static/media/fa-solid-900.woff2": "/static/media/fa-solid-900.0ae4e6254fc19607c79e.woff2",
-    "static/media/fa-brands-400.woff2": "/static/media/fa-brands-400.e7461d69dbbff1310a5c.woff2",
-    "static/media/fa-regular-400.woff2": "/static/media/fa-regular-400.1f38a564cd9eae27ebc3.woff2",
-    "static/media/error-page-not-found.webp": "/static/media/error-page-not-found.d633b3acd4a0721340ca.webp",
-    "static/media/fa-v4compatibility.woff2": "/static/media/fa-v4compatibility.661bd6b7245d5205d3e1.woff2",
-    "index.html": "/index.html",
-    "main.05527b23.css.map": "/static/css/main.05527b23.css.map",
-    "main.ecb8c13a.js.map": "/static/js/main.ecb8c13a.js.map",
-    "453.30ca1ec3.chunk.js.map": "/static/js/453.30ca1ec3.chunk.js.map"
+    "main.css": "/Movies/static/css/main.e1c86f06.css",
+    "main.js": "/Movies/static/js/main.f0ac2632.js",
+    "static/js/453.30ca1ec3.chunk.js": "/Movies/static/js/453.30ca1ec3.chunk.js",
+    "static/media/avatar.jpg": "/Movies/static/media/avatar.f1981e3741d9f24e6e6d.jpg",
+    "static/media/fa-solid-900.woff2": "/Movies/static/media/fa-solid-900.0ae4e6254fc19607c79e.woff2",
+    "static/media/fa-brands-400.woff2": "/Movies/static/media/fa-brands-400.e7461d69dbbff1310a5c.woff2",
+    "static/media/fa-regular-400.woff2": "/Movies/static/media/fa-regular-400.1f38a564cd9eae27ebc3.woff2",
+    "static/media/error-page-not-found.webp": "/Movies/static/media/error-page-not-found.d633b3acd4a0721340ca.webp",
+    "static/media/fa-v4compatibility.woff2": "/Movies/static/media/fa-v4compatibility.661bd6b7245d5205d3e1.woff2",
+    "index.html": "/Movies/index.html",
+    "main.e1c86f06.css.map": "/Movies/static/css/main.e1c86f06.css.map",
+    "main.f0ac2632.js.map": "/Movies/static/js/main.f0ac2632.js.map",
+    "453.30ca1ec3.chunk.js.map": "/Movies/static/js/453.30ca1ec3.chunk.js.map"
   },
   "entrypoints": [
-    "static/css/main.05527b23.css",
-    "static/js/main.ecb8c13a.js"
+    "static/css/main.e1c86f06.css",
+    "static/js/main.f0ac2632.js"
   ]
 }
