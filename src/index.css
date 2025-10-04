@@ -1,13 +1,37 @@
-body {
-  margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
-  -webkit-font-smoothing: antialiased;
-  -moz-osx-font-smoothing: grayscale;
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root{
+  --bg-main:#131722;
+  --text-color:#fff;
+  --font-main:"Montserrat", sans-serif;
+  --light-main:#24baef;
+  --border-color:#a8a8a83d
+}
+body{
+  background-color: var(--bg-main);
+  color: var(--text-color);
+  font-family: var(--font-main);
+}
+.bg-light-main{
+  background-color: var(--light-main);
+}
+.vote{
+  background-color: var(--light-main);
+  color: var(--font-main);
+}
+a ,a:hover{
+  text-decoration: none;
+  color: var(--text-color);
 }
 
-code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+
+.my-input{
+  background-color: transparent;
+  color:var(--text-color) ;
+  border: solid 1px var(--border-color);
+}
+
+.brdr{
+  height: 1px;
+  background-color: var(--border-color);
 }
